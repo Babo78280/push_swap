@@ -6,7 +6,7 @@
 /*   By: laissi <laissi@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/28 19:11:56 by laissi            #+#    #+#             */
-/*   Updated: 2026/03/29 22:18:33 by laissi           ###   ########.fr       */
+/*   Updated: 2026/03/30 23:38:55 by laissi           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,5 +34,12 @@ void	sort_five(int *a, int *b, int *size_a, int *size_b);
 int		i_min(int *tab, int size);
 int		is_valid_number(char *str);
 void	select_case(int *a, int *size_a, int *b, int *size_b);
+void	check_overflow(long res, int sign);
+void	free_split(char **result);
+char	**ft_split(char *str);
+int		is_space(char c);
+int		word_len(char *str, int start);
+char	*word_extract(char *str, int start, int len);
+int		put_error(int *a, int *b, char **args, int argc);
 
 #endif

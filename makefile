@@ -6,7 +6,7 @@
 #    By: laissi <laissi@student.42.fr>              +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/03/28 23:45:06 by laissi            #+#    #+#              #
-#    Updated: 2026/03/29 20:09:23 by laissi           ###   ########.fr        #
+#    Updated: 2026/03/30 23:10:44 by laissi           ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -21,7 +21,9 @@ SRC = main.c \
 	  op_swap.c \
 	  rdx.c \
 	  tools.c \
-	  special_case.c
+	  special_case.c \
+	  split.c \
+	  free.c 
 
 OBJ = $(SRC:.c=.o)
 
